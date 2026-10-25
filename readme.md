@@ -94,3 +94,7 @@ python src/rag/create_vector_db.py
 3. `방금 내용을 저장해줘` → `output/게보린_20251024_123456.md` 생성
 
 ---
+## 11. 화면 영상 미리보기
+### 메인 화면
+https://github.com/user-attachments/assets/f692c958-9088-40ef-a43a-f1e5d996db14
+
