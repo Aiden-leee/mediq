@@ -98,3 +98,9 @@ python src/rag/create_vector_db.py
 ### 메인 화면
 https://github.com/user-attachments/assets/f692c958-9088-40ef-a43a-f1e5d996db14
 
+## 채팅 화면
+https://github.com/user-attachments/assets/4b4878e7-3b34-4f0e-a83d-581fd28d5587
+
+### 내용 저장 화면
+https://github.com/user-attachments/assets/de1b3f9f-f691-4f75-9d90-a7d9fe79ead2
+
