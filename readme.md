@@ -6,6 +6,12 @@ Streamlit UI + LangGraph 에이전트 + MCP(stdio) RAG/파일 도구 + OpenAI �
 💬 의약품 정보(효능, 사용방법, 사용전 주의사항, 사용중 주의사항, 이상반응, 보관방법) 검색
 ```
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/35b002a0-30b4-4602-82aa-0628d1d07657" width="48%" />
+  <img src="https://github.com/user-attachments/assets/12d4adc2-b41a-4e90-9465-33ec3fc648f8" width="48%" />
+</p>
+
+
 ---
 
 ## 1. 서비스 구성 요약
